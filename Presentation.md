@@ -1,2 +1,3 @@
 > Presentation for HYME
-[[images/hyme_1.jpeg]]
+
+[[images/ppt/hyme_1.jpeg]]
