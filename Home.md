@@ -37,7 +37,7 @@ understanding the speech at a glance.
 * STT(Speech-to-text) service -> using GoogleCloudSpeechAPI, you can convert speech into text<br>
 * SpeechAlgorithm -> The algorithm that predicts the type of speech(opinion, information, ask&answer, etc.)<br>
                      by the context of words(it detects the pattern of speech)<br>
-<i> The details will be shown in the next category. </i>
+<i>The details will be shown in the next category. </i>
 
 ***
 
