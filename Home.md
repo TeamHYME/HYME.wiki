@@ -65,4 +65,4 @@ understanding the speech at a glance.
 
 # 7. Demo
 
-[[videos/demo.mp4]]
+<video src="demo.mp4" width="320" height="200" controls preload></video>
