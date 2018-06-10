@@ -64,4 +64,4 @@ understanding the speech at a glance.
 
 
 # 7. Demo
-[![Video Label](http://img.youtube.com/vi/xBvsbU5M2pE/0.jpg)](https://youtu.be/xBvsbU5M2pE?t=0s) Video Label
+https://youtu.be/xBvsbU5M2pE
