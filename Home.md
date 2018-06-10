@@ -50,7 +50,7 @@ understanding the speech at a glance.
                      by the context of words(it detects the pattern of speech)<br>
 <br>
 <i>The details will be shown in the 'Code Example' page.<br>
-You can also see all the details of Java class in 'Code Explanation' page.</i>
+You can also see all the details of Java classes in 'Code Explanation' page.</i>
 
 
 ***
