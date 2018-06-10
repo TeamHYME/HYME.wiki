@@ -64,5 +64,3 @@ understanding the speech at a glance.
 
 
 # 7. Demo
-
-<video src="videos/demo.mp4" width="320" height="200" controls preload></video>
