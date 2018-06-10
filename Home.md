@@ -56,3 +56,5 @@ understanding the speech at a glance.
 
 
 # 6. Screen Shots
+
+[[images/home.jpg]]
