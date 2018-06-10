@@ -64,5 +64,4 @@ understanding the speech at a glance.
 
 
 # 7. Demo
-
-<video src="demo.mp4" width="320" height="200" controls preload></video>
+[![Video Label](http://img.youtube.com/vi/xBvsbU5M2pE/0.jpg)](https://youtu.be/xBvsbU5M2pE)
