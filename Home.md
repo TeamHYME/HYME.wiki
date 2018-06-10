@@ -26,10 +26,12 @@ understanding the speech at a glance.
 
 ***
 
-# 4. Installation
+# 4. Environment
 > The application is made with
 * AndroidStudio(JAVA, XML)
 * GoogleCloudSpeechAPI(An API for STT(Speech-to-text) service)
+* MySQL(For database)
+
 
 ***
 
@@ -39,8 +41,4 @@ understanding the speech at a glance.
 * SpeechAlgorithm -> The algorithm that predicts the type of speech(opinion, information, ask&answer, etc.)<br>
                      by the context of words(it detects the pattern of speech)<br>
 <br>
-<i>The details will be shown in the next category. </i>
-
-***
-
-# 6. Example code
+<i>The details will be shown in the 'example code' page. </i>
