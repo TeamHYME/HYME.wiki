@@ -49,7 +49,8 @@ understanding the speech at a glance.
 * SpeechAlgorithm -> The algorithm that predicts the type of speech(opinion, information, ask&answer, etc.) 
                      by the context of words(it detects the pattern of speech)<br>
 <br>
-<i>The details will be shown in the 'Code Example' page. </i>
+<i>The details will be shown in the 'Code Example' page.<br>
+You can also see all the details of Java class in 'Code Explanation' page.</i>
 
 
 ***
