@@ -33,7 +33,7 @@ understanding the speech at a glance.
 ***
 
 
-# 4. Environment
+# 4. Environment(Installation)
 > The application is made with
 * AndroidStudio(JAVA, XML)
 * GoogleCloudSpeechAPI(An API for STT(Speech-to-text) service)
@@ -46,7 +46,7 @@ understanding the speech at a glance.
 # 5. About API
 > The application has 2 main features :
 * STT(Speech-to-text) service -> using GoogleCloudSpeechAPI, you can convert speech into text<br>
-* SpeechAlgorithm -> The algorithm that predicts the type of speech(opinion, information, ask&answer, etc.)<br>
+* SpeechAlgorithm -> The algorithm that predicts the type of speech(opinion, information, ask&answer, etc.) 
                      by the context of words(it detects the pattern of speech)<br>
 <br>
 <i>The details will be shown in the 'example code' page. </i>
@@ -65,4 +65,4 @@ understanding the speech at a glance.
 
 # 7. Demo
 
-<video src="videos/demo.mp4" width="320" height="200" controls preload></video>
+<video src="demo.mp4" width="320" height="200" controls preload></video>
