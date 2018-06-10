@@ -64,5 +64,3 @@ understanding the speech at a glance.
 
 
 # 7. Demo
-
-<iframe width="640" height="360" src="https://youtu.be/xBvsbU5M2pE" frameborder="0" gesture="media" allowfullscreen=""></iframe>
