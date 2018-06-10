@@ -33,7 +33,7 @@ understanding the speech at a glance.
 ***
 
 
-# 4. Environment
+# 4. Environment(Installation)
 > The application is made with
 * AndroidStudio(JAVA, XML)
 * GoogleCloudSpeechAPI(An API for STT(Speech-to-text) service)
