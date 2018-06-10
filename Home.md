@@ -4,18 +4,23 @@
 
 ***
 
+
 # 1. Title
 HYME(Have Your Meeting Easy)<br>
 "The Application for helping you writing meeting log!"
 
+
 ***
+
 
 # 2. Member Information
 * 박동민(gookldm@gmail.com)
 * 김혜미(zozon1330@gmail.com)
 * 김단우(k.danwoo91@gmail.com)
 
+
 ***
+
 
 # 3. Motivation
 
@@ -24,7 +29,9 @@ We want to make the application which can help people writing meeting log easily
 saving all the contents of the meeting(which means, speech) and make it easier to<br>
 understanding the speech at a glance.
 
+
 ***
+
 
 # 4. Environment
 > The application is made with
@@ -35,6 +42,7 @@ understanding the speech at a glance.
 
 ***
 
+
 # 5. About API
 > The application has 2 main features :
 * STT(Speech-to-text) service -> using GoogleCloudSpeechAPI, you can convert speech into text<br>
@@ -42,3 +50,10 @@ understanding the speech at a glance.
                      by the context of words(it detects the pattern of speech)<br>
 <br>
 <i>The details will be shown in the 'example code' page. </i>
+
+
+***
+
+
+# 6. Screen Shots
+[[images/home.jpg]]
