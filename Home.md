@@ -13,6 +13,7 @@ HYME(Have Your Meeting Easy)<br>
 # 2. Member Information
 * 박동민(gookldm@gmail.com)
 * 김혜미(zozon1330@gmail.com)
+* 김단우(k.danwoo91@gmail.com)
 
 ***
 
