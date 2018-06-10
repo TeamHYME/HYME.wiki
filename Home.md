@@ -50,3 +50,10 @@ understanding the speech at a glance.
                      by the context of words(it detects the pattern of speech)<br>
 <br>
 <i>The details will be shown in the 'example code' page. </i>
+
+
+***
+
+
+# 6. Screen Shots
+[[images/home.jpg]]
