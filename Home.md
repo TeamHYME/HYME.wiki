@@ -57,4 +57,4 @@ understanding the speech at a glance.
 
 # 6. Screen Shots
 
-[[images/home.jpg]]
+[[images/home.jpg]] [[images/room_list.jpg]] [[images/create_room.jpg]] [[images/meeting_room.jpg]]
